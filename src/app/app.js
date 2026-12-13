@@ -241,7 +241,7 @@ function __main__(){
       color: [1, 1, 1, 1],
       texture: stoneTexture._specularTexture
     },
-    displacement: stoneTexture._bumpTexture,
+    displacement: stoneTexture._defaultTexture,
     normal: stoneTexture._normalTexture,
     textureOption: 1,
     textureType: 'concrete'

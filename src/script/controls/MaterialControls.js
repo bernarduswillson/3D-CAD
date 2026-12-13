@@ -49,7 +49,10 @@ class MaterialControls {
         this.initDiffuseTexture = this._material._diffuse.texture ? "on" : "off";
         this.initSpecularColor = this._material._specular.color;
         this.initSpecularTexture = this._material._specular.texture ? "on" : "off";
-        this.initDisplacementTexture = this._material._displacement ? "on" : "off";
+        const displacementMap = this._material._displacement;
+        const usesDisplacementMap = displacementMap &&
+          !this._textures.some(texture => texture._defaultTexture === displacementMap);
+        this.initDisplacementTexture = usesDisplacementMap ? "on" : "off";
         this.initNormalTexture = this._material._normal ? "on" : "off";
         this.initTextureOption = this._material._textureType;
         
