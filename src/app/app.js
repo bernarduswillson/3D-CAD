@@ -109,77 +109,77 @@ const projectionType = document.getElementById("projection-type");
 // Textures
 const concreteTexture = new NormalTexture(
   [
-    "../../test/texture/concrete/Normal.jpg",
-    "../../test/texture/concrete/Bump.png", 
-    "../../test/texture/concrete/Diffuse.jpg", 
-    "../../test/texture/concrete/Specular.jpg"
+    "./assets/textures/concrete/Normal.jpg",
+    "./assets/textures/concrete/Bump.png",
+    "./assets/textures/concrete/Diffuse.jpg",
+    "./assets/textures/concrete/Specular.jpg"
   ]
 );
 concreteTexture.load(webgl._gl);
 
 const mudTexture = new NormalTexture(
   [
-    "../../test/texture/mud/Normal.jpg",
-    "../../test/texture/mud/Bump.png",
-    "../../test/texture/mud/Diffuse.jpg",
-    "../../test/texture/mud/Specular.jpg"
+    "./assets/textures/mud/Normal.jpg",
+    "./assets/textures/mud/Bump.png",
+    "./assets/textures/mud/Diffuse.jpg",
+    "./assets/textures/mud/Specular.jpg"
   ]
 );
 mudTexture.load(webgl._gl);
 
 const grassTexture = new NormalTexture(
   [
-    "../../test/texture/grass/Normal.jpg",
-    "../../test/texture/grass/Bump.png",
-    "../../test/texture/grass/Diffuse.jpg",
-    "../../test/texture/grass/Specular.jpg"
+    "./assets/textures/Grass/Normal.jpg",
+    "./assets/textures/Grass/Bump.png",
+    "./assets/textures/Grass/Diffuse.jpg",
+    "./assets/textures/Grass/Specular.jpg"
   ]
 );
 grassTexture.load(webgl._gl);
 
 const metallicTexture = new NormalTexture(
   [
-    "../../test/texture/metal/Normal.jpg",
-    "../../test/texture/metal/Bump.jpg",
-    "../../test/texture/metal/Diffuse.jpg",
-    "../../test/texture/metal/Specular.jpg"
+    "./assets/textures/metal/Normal.jpg",
+    "./assets/textures/metal/Bump.jpg",
+    "./assets/textures/metal/Diffuse.jpg",
+    "./assets/textures/metal/Specular.jpg"
   ]
 );
 metallicTexture.load(webgl._gl);
 
 const stoneTexture = new NormalTexture(
   [
-    "../../test/texture/stone/Normal.jpg",
-    "../../test/texture/stone/Bump.png",
-    "../../test/texture/stone/Diffuse.jpg",
-    "../../test/texture/stone/Specular.jpg"
+    "./assets/textures/stone/Normal.jpg",
+    "./assets/textures/stone/Bump.png",
+    "./assets/textures/stone/Diffuse.jpg",
+    "./assets/textures/stone/Specular.jpg"
   ]
 );
 stoneTexture.load(webgl._gl);
 
 const environmentTexture = new EnvironmentTexture(
   [
-    {src: '../../test/texture/pos-x.jpg',
+    {src: './assets/textures/pos-x.jpg',
       width: 512,
       height: 512
     },
-    {src: '../../test/texture/neg-x.jpg',
+    {src: './assets/textures/neg-x.jpg',
       width: 512,
       height: 512
     },
-    {src: '../../test/texture/pos-y.jpg',
+    {src: './assets/textures/pos-y.jpg',
       width: 512,
       height: 512
     },
-    {src: '../../test/texture/neg-y.jpg',
+    {src: './assets/textures/neg-y.jpg',
       width: 512,
       height: 512
     },
-    {src: '../../test/texture/pos-z.jpg',
+    {src: './assets/textures/pos-z.jpg',
       width: 512,
       height: 512
     },
-    {src: '../../test/texture/neg-z.jpg',
+    {src: './assets/textures/neg-z.jpg',
       width: 512,
       height: 512
     }

@@ -34,7 +34,7 @@ class EnvironmentTexture extends Texture {
       gl.texImage2D(face, level, internalFormat, width, height, border, srcFormat, srcType, null);
 
       const image = new Image();
-      image.src = this._environment[i].src;
+      image.src = this.resolveImageSource(this._environment[i].src);
       image.onload = () => {
         gl.bindTexture(gl.TEXTURE_CUBE_MAP, texture);
         gl.texImage2D(face, level, internalFormat, srcFormat, srcType, image);

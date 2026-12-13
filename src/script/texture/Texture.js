@@ -18,6 +18,15 @@ class Texture {
     return gl[constant];
   }
 
+  resolveImageSource(source) {
+    // Saved scenes can still reference the former texture directory.
+    const legacyPath = /^(?:(?:\.\.\/)+|\.\/|\/)?test\/texture\/(.+)$/.exec(source);
+    if (legacyPath) {
+      return `./assets/textures/${legacyPath[1].replace(/^grass\//, 'Grass/')}`;
+    }
+    return source;
+  }
+
   // JSON parser
   toJSON() {
     return {};

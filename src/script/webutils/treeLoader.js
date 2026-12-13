@@ -80,7 +80,7 @@ const data = {
                 ],
                 "shininess": 32,
                 "texture": {
-                    "image": "../../test/texture/wood.png"
+                    "image": "./assets/textures/wood.png"
                 },
                 "type": "PhongMaterial"
             },
