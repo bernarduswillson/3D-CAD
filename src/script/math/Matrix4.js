@@ -1,5 +1,5 @@
 import Matrix from './Matrix.js';
-import { degToRad } from './Converter.js';
+import { degToRad } from './converter.js';
 import Vector3 from './Vector3.js';
 
 class Matrix4 extends Matrix {
